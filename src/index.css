@@ -1,0 +1,86 @@
+
+.MyLogo {
+    width: 100px;
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+  background-color: #141414;
+  color: #ffffff;
+  margin: 0;
+}
+
+.Myheader {
+  background-color: #212529;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.55);
+  z-index: 1030;
+}
+
+.btn:hover {
+    background-color: #808080;
+    color: #ffffff !important;
+}
+
+.myRating .form-check-input:checked {
+  background-color: #dc3545;
+  border-color: #dc3545;
+}
+
+.myRating .form-check-input:focus {
+  border-color: #dc3545;
+  box-shadow: 0 0 0 0.25rem rgba(220, 53, 69, 0.25);
+}
+
+.search-input:focus {
+  box-shadow: none;
+  outline: none;
+}
+
+
+.MyLogo {
+  width: 120px;
+  padding: 0;
+}
+
+.navbar-nav .nav-link {
+  padding-left: 0.35rem;
+  padding-right: 0.35rem;
+  white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+  .MyLogo {
+    width: 100px;
+  }
+
+  .navbar-nav .nav-link {
+    font-size: 0.7rem;
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+  }
+} 
+
+.card-img{
+  transition: transform 0.25s ease, box-shadow 0.25s ease !important;
+  cursor: pointer;
+}
+
+.card-img:hover {
+  transform: scale(1.06) !important;
+}
+
+.icon {
+    cursor: pointer;
+}
+
+.styleTextarea:focus {
+  border-color: #dc3545;
+  box-shadow: 0 0 0 0.25rem #dc354559;
+}
+
+.search-input::-webkit-search-cancel-button {
+  cursor: pointer;
+  filter: invert(27%) sepia(91%) saturate(2466%) hue-rotate(334deg) brightness(92%) contrast(92%);
+}
