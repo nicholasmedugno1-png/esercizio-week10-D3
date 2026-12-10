@@ -5,6 +5,7 @@ export const fetchOmdb = async (endpoint) => {
     throw new Error("Endpoint mancante");
   }
 
+
   const normalizedBase = OMDB_URL.endsWith("/") ? OMDB_URL : `${OMDB_URL}/`;
   const cleanEndpoint = endpoint.startsWith("/") ? endpoint.slice(1) : endpoint;
   const separator = cleanEndpoint.includes("?") ? "&" : "?";

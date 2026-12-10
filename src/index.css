@@ -84,3 +84,11 @@ body {
   cursor: pointer;
   filter: invert(27%) sepia(91%) saturate(2466%) hue-rotate(334deg) brightness(92%) contrast(92%);
 }
+
+.msgErrorUrl {
+
+}
+
+.myComment{
+  border-radius: 8px;
+}

@@ -126,7 +126,7 @@ class SectionComments extends Component {
         } = this.state;
 
         return (
-            <div className="bg-dark text-light" data-bs-theme="dark">
+            <div className="bg-dark text-light rounded" data-bs-theme="dark">
                 <MyAlert
                     text={error}
                     variant="danger"
@@ -141,7 +141,7 @@ class SectionComments extends Component {
                     }}
                 />
 
-                <Form onSubmit={this.handleSubmit} className="mb-4 bg-dark text-light">
+                <Form onSubmit={this.handleSubmit} className="mb-4 bg-dark text-light p-5 ">
                     <Form.Group className="mb-3 myRating text-center" controlId="commentRating">
                         <Form.Label className="d-block">Voto</Form.Label>
                         {[1, 2, 3, 4, 5].map((num) => (

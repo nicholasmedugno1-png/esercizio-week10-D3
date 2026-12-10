@@ -1,5 +1,5 @@
 import { Component } from "react";
-import { Alert, Col, Container, Row, Spinner } from "react-bootstrap";
+import { Col, Container, Row, Spinner } from "react-bootstrap";
 import { fetchOmdb } from "../FetchApi/OMDb";
 import MyCard from "./MyCard";
 import MyAlert from "./MyAlert";
@@ -42,9 +42,9 @@ class MyGallery extends Component {
 
   render() {
     const { movies, isLoading, error } = this.state;
-const { title, limit } = this.props;
+    const { title, limit } = this.props;
 
-const visibleMovies =
+    const visibleMovies =
       typeof limit === "number" && limit > 0
         ? movies.slice(0, limit)
         : movies;

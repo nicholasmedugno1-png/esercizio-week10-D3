@@ -2,7 +2,10 @@ import { Container, Form } from "react-bootstrap";
 import { BsGrid3X3GapFill, BsGridFill } from "react-icons/bs";
 function MyHero({ selectedGenre = "", onSelectGenre }) {
     return (
-        <Container fluid as="section" className="d-flex align-self-center py-3 px-3 text-white bg-dark">
+        <Container
+            fluid
+            as="section"
+            className="d-flex align-self-center p-3 text-white bg-dark">
             <div className="d-flex align-items-center gap-3">
                 <h2 className="mb-0 fs-3">TV Shows</h2>
 
@@ -21,7 +24,7 @@ function MyHero({ selectedGenre = "", onSelectGenre }) {
             </div>
             <div className="ms-auto d-flex gap-2">
                 <BsGridFill className="icon" />
-                <BsGrid3X3GapFill className="icon"/>
+                <BsGrid3X3GapFill className="icon" />
             </div>
         </Container>
     );
